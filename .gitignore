@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files - add only if dataset is public and allowed
+*.csv
+*.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
